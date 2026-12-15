@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kawaii_decor:block/dango_plate"
+    },
+    "facing=east": {
+      "model": "kawaii_decor:block/dango_plate",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kawaii_decor:block/dango_plate",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kawaii_decor:block/dango_plate",
+      "y": 270
+    }
+  }
+}

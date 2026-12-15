@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kawaii_decor:block/kokeshi_doll"
+    },
+    "facing=east": {
+      "model": "kawaii_decor:block/kokeshi_doll",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kawaii_decor:block/kokeshi_doll",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kawaii_decor:block/kokeshi_doll",
+      "y": 270
+    }
+  }
+}

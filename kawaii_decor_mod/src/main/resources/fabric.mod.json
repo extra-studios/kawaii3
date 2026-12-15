@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "kawaii_decor",
+  "version": "${version}",
+  "name": "Kawaii Decor",
+  "description": "Ten cutecore Japanese kawaii interior decor items: lanterns, plushies, cushions, lamps and more.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/kawaii_decor/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.kawaiidecor.KawaiiDecor"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

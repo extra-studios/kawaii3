@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kawaii_decor:block/sakura_lantern"
+    },
+    "facing=east": {
+      "model": "kawaii_decor:block/sakura_lantern",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kawaii_decor:block/sakura_lantern",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kawaii_decor:block/sakura_lantern",
+      "y": 270
+    }
+  }
+}

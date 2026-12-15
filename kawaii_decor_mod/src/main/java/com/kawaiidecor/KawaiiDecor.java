@@ -1,0 +1,75 @@
+package com.kawaiidecor;
+
+import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.block.Block;
+import net.minecraft.block.AbstractBlock;
+import net.minecraft.block.MapColor;
+import net.minecraft.block.piston.PistonBehavior;
+import net.minecraft.item.BlockItem;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.sound.BlockSoundGroup;
+import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class KawaiiDecor implements ModInitializer {
+    public static final String MOD_ID = "kawaii_decor";
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+    /** Box is in 1/16 block units, defined for a north-facing placement (matches the JSON models). */
+    private record Decor(String id, double x1, double y1, double z1, double x2, double y2, double z2,
+                         int light, BlockSoundGroup sound) {}
+
+    private static final Decor[] DECOR = {
+        new Decor("sakura_lantern", 4.0, 0.0, 4.0, 12.0, 13.0, 12.0, 12, BlockSoundGroup.LANTERN),
+        new Decor("maneki_neko", 2.0, 0.0, 4.0, 14.0, 15.0, 11.0, 0, BlockSoundGroup.STONE),
+        new Decor("bunny_plush", 4.0, 0.0, 4.0, 12.0, 16.0, 12.0, 0, BlockSoundGroup.WOOL),
+        new Decor("zabuton_cushion", 2.0, 0.0, 2.0, 14.0, 4.0, 14.0, 0, BlockSoundGroup.WOOL),
+        new Decor("strawberry_milk_lamp", 4.0, 0.0, 4.0, 12.0, 12.0, 12.0, 13, BlockSoundGroup.GLASS),
+        new Decor("sakura_vase", 3.0, 0.0, 5.0, 13.0, 15.0, 11.0, 0, BlockSoundGroup.STONE),
+        new Decor("cloud_lamp", 2.0, 0.0, 5.0, 14.0, 9.0, 11.0, 14, BlockSoundGroup.WOOL),
+        new Decor("kokeshi_doll", 4.0, 0.0, 4.0, 12.0, 15.0, 12.0, 0, BlockSoundGroup.WOOD),
+        new Decor("tea_set", 2.0, 0.0, 4.0, 14.0, 8.0, 12.0, 0, BlockSoundGroup.STONE),
+        new Decor("dango_plate", 3.0, 0.0, 3.0, 13.0, 12.0, 13.0, 0, BlockSoundGroup.STONE) 
+    };
+
+    @Override
+    public void onInitialize() {
+        List<Item> items = new ArrayList<>();
+
+        for (Decor d : DECOR) {
+            final int light = d.light();
+            AbstractBlock.Settings settings = AbstractBlock.Settings.create()
+                    .mapColor(MapColor.PINK)
+                    .strength(0.5f)
+                    .sounds(d.sound())
+                    .nonOpaque()
+                    .pistonBehavior(PistonBehavior.DESTROY)
+                    .luminance(state -> light);
+
+            Identifier id = new Identifier(MOD_ID, d.id());
+            Block block = Registry.register(Registries.BLOCK, id,
+                    new DecorBlock(settings, d.x1(), d.y1(), d.z1(), d.x2(), d.y2(), d.z2()));
+            Item item = Registry.register(Registries.ITEM, id, new BlockItem(block, new Item.Settings()));
+            items.add(item);
+        }
+
+        Registry.register(Registries.ITEM_GROUP, new Identifier(MOD_ID, "main"),
+                FabricItemGroup.builder()
+                        .icon(() -> new ItemStack(items.get(0)))
+                        .displayName(Text.translatable("itemGroup." + MOD_ID + ".main"))
+                        .entries((context, entries) -> items.forEach(i -> entries.add(i)))
+                        .build());
+
+        LOGGER.info("Kawaii Decor loaded: {} cute items registered", items.size());
+    }
+}
