@@ -63,6 +63,22 @@ public class KawaiiDecor implements ModInitializer {
             items.add(item);
         }
 
+        // ---- v1.1: tech decor ----
+        registerExtra(items, "pc_case", new DecorBlock.Styled(
+                AbstractBlock.Settings.create().mapColor(MapColor.PINK).strength(1.0f)
+                        .sounds(BlockSoundGroup.METAL).nonOpaque()
+                        .pistonBehavior(PistonBehavior.DESTROY).luminance(state -> 5),
+                4, 0, 2, 12, 16, 14, 3));
+        registerExtra(items, "dual_monitor", new DecorBlock(
+                AbstractBlock.Settings.create().mapColor(MapColor.PINK).strength(0.8f)
+                        .sounds(BlockSoundGroup.METAL).nonOpaque()
+                        .pistonBehavior(PistonBehavior.DESTROY).luminance(state -> 7),
+                0, 0, 3, 16, 13, 15));
+        registerExtra(items, "kawaii_poster", new DecorBlock.Poster(
+                AbstractBlock.Settings.create().mapColor(MapColor.PINK).strength(0.2f)
+                        .sounds(BlockSoundGroup.WOOL).nonOpaque().noCollision()
+                        .pistonBehavior(PistonBehavior.DESTROY)));
+
         Registry.register(Registries.ITEM_GROUP, new Identifier(MOD_ID, "main"),
                 FabricItemGroup.builder()
                         .icon(() -> new ItemStack(items.get(0)))
@@ -71,5 +87,11 @@ public class KawaiiDecor implements ModInitializer {
                         .build());
 
         LOGGER.info("Kawaii Decor loaded: {} cute items registered", items.size());
+    }
+
+    private static void registerExtra(List<Item> items, String name, Block block) {
+        Identifier id = new Identifier(MOD_ID, name);
+        Registry.register(Registries.BLOCK, id, block);
+        items.add(Registry.register(Registries.ITEM, id, new BlockItem(block, new Item.Settings())));
     }
 }

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kawaii_decor:block/dual_monitor"
+    },
+    "facing=east": {
+      "model": "kawaii_decor:block/dual_monitor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kawaii_decor:block/dual_monitor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kawaii_decor:block/dual_monitor",
+      "y": 270
+    }
+  }
+}
