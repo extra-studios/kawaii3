@@ -20,4 +20,3 @@ jobs:
         with:
           name: kawaii_decor-jar
           path: build/libs/*.jar
-
