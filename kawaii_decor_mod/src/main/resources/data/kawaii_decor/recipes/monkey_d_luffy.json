@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:wheat"
+    },
+    "Y": {
+      "item": "minecraft:red_wool"
+    },
+    "Z": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "result": {
+    "item": "kawaii_decor:monkey_d_luffy",
+    "count": 1
+  }
+}

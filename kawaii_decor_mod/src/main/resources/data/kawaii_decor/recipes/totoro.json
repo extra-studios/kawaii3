@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:gray_dye"
+    },
+    "Y": {
+      "item": "minecraft:gray_wool"
+    },
+    "Z": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "result": {
+    "item": "kawaii_decor:totoro",
+    "count": 1
+  }
+}

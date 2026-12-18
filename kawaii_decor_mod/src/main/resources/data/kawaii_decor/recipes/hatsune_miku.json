@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:cyan_dye"
+    },
+    "Y": {
+      "item": "minecraft:light_gray_wool"
+    },
+    "Z": {
+      "item": "minecraft:black_wool"
+    }
+  },
+  "result": {
+    "item": "kawaii_decor:hatsune_miku",
+    "count": 1
+  }
+}

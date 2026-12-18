@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:pink_dye"
+    },
+    "Y": {
+      "item": "minecraft:white_wool"
+    },
+    "Z": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "result": {
+    "item": "kawaii_decor:chiikawa",
+    "count": 1
+  }
+}

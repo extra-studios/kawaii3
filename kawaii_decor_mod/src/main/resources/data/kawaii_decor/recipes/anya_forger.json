@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:pink_dye"
+    },
+    "Y": {
+      "item": "minecraft:black_wool"
+    },
+    "Z": {
+      "item": "minecraft:gray_wool"
+    }
+  },
+  "result": {
+    "item": "kawaii_decor:anya_forger",
+    "count": 1
+  }
+}

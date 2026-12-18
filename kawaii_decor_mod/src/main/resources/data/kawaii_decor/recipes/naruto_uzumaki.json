@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:yellow_dye"
+    },
+    "Y": {
+      "item": "minecraft:orange_wool"
+    },
+    "Z": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "result": {
+    "item": "kawaii_decor:naruto_uzumaki",
+    "count": 1
+  }
+}

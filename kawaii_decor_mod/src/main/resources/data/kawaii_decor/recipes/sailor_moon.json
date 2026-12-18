@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:yellow_dye"
+    },
+    "Y": {
+      "item": "minecraft:white_wool"
+    },
+    "Z": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "result": {
+    "item": "kawaii_decor:sailor_moon",
+    "count": 1
+  }
+}
