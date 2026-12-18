@@ -97,7 +97,7 @@ public class FigureBlock extends Block {
     }
 
     @Override
-    public ItemStack getPickStack(BlockView world, BlockPos pos, BlockState state) {
+    public ItemStack getPickStack(WorldView world, BlockPos pos, BlockState state) {
         int last = lastFilled(state);
         return last < 0 ? ItemStack.EMPTY : new ItemStack(ITEMS[state.get(SLOTS[last])]);
     }
