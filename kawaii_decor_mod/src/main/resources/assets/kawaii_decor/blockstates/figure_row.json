@@ -1,0 +1,1408 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot0": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot1": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot2": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot0": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot1": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot2": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot0": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot1": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot2": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot0": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot1": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_1_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_2_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_3_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "4"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_4_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "5"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_5_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "6"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_6_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "7"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_7_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "8"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_8_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "9"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_9_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "10"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_10_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "11"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_11_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot2": "12"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/figure_12_2",
+        "y": 270
+      }
+    }
+  ]
+}

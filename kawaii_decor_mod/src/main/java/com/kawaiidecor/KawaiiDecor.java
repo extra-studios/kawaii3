@@ -79,6 +79,19 @@ public class KawaiiDecor implements ModInitializer {
                         .sounds(BlockSoundGroup.WOOL).nonOpaque().noCollision()
                         .pistonBehavior(PistonBehavior.DESTROY)));
 
+        // ---- v1.2: collectible figures (up to 3 per block) ----
+        FigureBlock.FIGURE_BLOCK = Registry.register(Registries.BLOCK, new Identifier(MOD_ID, "figure_row"),
+                new FigureBlock(AbstractBlock.Settings.create().mapColor(MapColor.PINK).strength(0.3f)
+                        .sounds(BlockSoundGroup.STONE).nonOpaque().noCollision()
+                        .pistonBehavior(PistonBehavior.DESTROY)));
+        String[] figureIds = {"teal_idol", "pink_mage", "orange_ninja", "straw_hat", "checker_swordsman", "silver_elf", "neko_maid", "shrine_maiden", "kitsune", "plugsuit_pilot", "cat_mascot", "bunny_idol"};
+        for (int i = 0; i < figureIds.length; i++) {
+            Item figure = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "figure_" + figureIds[i]),
+                    new FigureBlock.FigureItem(new Item.Settings(), i + 1));
+            FigureBlock.ITEMS[i + 1] = figure;
+            items.add(figure);
+        }
+
         Registry.register(Registries.ITEM_GROUP, new Identifier(MOD_ID, "main"),
                 FabricItemGroup.builder()
                         .icon(() -> new ItemStack(items.get(0)))

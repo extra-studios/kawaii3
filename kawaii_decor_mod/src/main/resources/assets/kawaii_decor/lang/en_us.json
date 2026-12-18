@@ -12,5 +12,18 @@
   "block.kawaii_decor.dango_plate": "Hanami Dango Plate",
   "block.kawaii_decor.kawaii_poster": "Kawaii Poster",
   "block.kawaii_decor.pc_case": "Kawaii PC Case",
-  "block.kawaii_decor.dual_monitor": "Dual Monitor Setup"
+  "block.kawaii_decor.dual_monitor": "Dual Monitor Setup",
+  "block.kawaii_decor.figure_row": "Figure Row",
+  "item.kawaii_decor.figure_teal_idol": "Teal Twintail Idol Figure",
+  "item.kawaii_decor.figure_pink_mage": "Pink Magical Girl Figure",
+  "item.kawaii_decor.figure_orange_ninja": "Orange Ninja Figure",
+  "item.kawaii_decor.figure_straw_hat": "Straw Hat Adventurer Figure",
+  "item.kawaii_decor.figure_checker_swordsman": "Checkered Swordsman Figure",
+  "item.kawaii_decor.figure_silver_elf": "Silver Elf Mage Figure",
+  "item.kawaii_decor.figure_neko_maid": "Neko Maid Figure",
+  "item.kawaii_decor.figure_shrine_maiden": "Shrine Maiden Figure",
+  "item.kawaii_decor.figure_kitsune": "Kitsune Girl Figure",
+  "item.kawaii_decor.figure_plugsuit_pilot": "Plugsuit Pilot Girl Figure",
+  "item.kawaii_decor.figure_cat_mascot": "Round Cat Mascot Figure",
+  "item.kawaii_decor.figure_bunny_idol": "Sleepy Bunny Idol Figure"
 }
