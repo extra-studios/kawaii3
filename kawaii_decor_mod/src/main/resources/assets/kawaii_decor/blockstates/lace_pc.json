@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kawaii_decor:block/lace_pc"
+  },
+  "facing=east": {
+   "model": "kawaii_decor:block/lace_pc",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kawaii_decor:block/lace_pc",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kawaii_decor:block/lace_pc",
+   "y": 270
+  }
+ }
+}

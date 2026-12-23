@@ -9,7 +9,8 @@
   "icon": "assets/kawaii_decor/icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.kawaiidecor.KawaiiDecor"]
+    "main": ["com.kawaiidecor.KawaiiDecor"],
+    "client": ["com.kawaiidecor.KawaiiDecorClient"]
   },
   "depends": {
     "fabricloader": ">=0.15.0",
