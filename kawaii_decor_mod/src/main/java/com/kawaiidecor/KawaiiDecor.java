@@ -92,6 +92,26 @@ public class KawaiiDecor implements ModInitializer {
             items.add(figure);
         }
 
+        // ---- v1.3: blank spacer figure ----
+        Item blank = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "blank_figure"),
+                new FigureBlock.FigureItem(new Item.Settings(), FigureBlock.FIGURES));
+        FigureBlock.ITEMS[FigureBlock.FIGURES] = blank;
+        items.add(blank);
+
+        // ---- v1.3: maximalist bedroom decor ----
+        registerExtra(items, "fairy_lights", new WallDecor(soft(BlockSoundGroup.WOOL).noCollision().luminance(state -> 10), 0, 9, 14.5, 16, 14, 16, 3));
+        registerExtra(items, "heart_mirror", new WallDecor(soft(BlockSoundGroup.WOOL).noCollision(), 1, 0, 14.5, 15, 16, 16, 3));
+        registerExtra(items, "wall_hanging", new WallDecor(soft(BlockSoundGroup.WOOL).noCollision(), 0, 0, 14.5, 16, 16, 16, 3));
+        registerExtra(items, "neon_sign", new WallDecor(soft(BlockSoundGroup.WOOL).noCollision().luminance(state -> 12), 0.8, 1, 14.8, 15.2, 15, 16, 3));
+        registerExtra(items, "plush_pile", new DecorBlock.Styled(soft(BlockSoundGroup.WOOL), 2, 0, 3.5, 14, 16, 11.5, 3));
+        registerExtra(items, "cloud_pouf", new DecorBlock.Styled(soft(BlockSoundGroup.WOOL), 1, 0, 1, 15, 9, 15, 3));
+        registerExtra(items, "bedside_table", new DecorBlock.Styled(soft(BlockSoundGroup.WOOD).luminance(state -> state.get(DecorBlock.Styled.STYLE) == 0 ? 9 : 0), 2, 0, 3, 14, 15.5, 13, 2));
+        registerExtra(items, "vanity_table", new DecorBlock.Styled(soft(BlockSoundGroup.WOOD).luminance(state -> 6), 1, 0, 5.8, 15, 16, 13, 2));
+        registerExtra(items, "pillow_pile", new DecorBlock.Styled(soft(BlockSoundGroup.WOOL), 2, 0, 3, 14, 8, 13, 3));
+        registerExtra(items, "cute_rug", new DecorBlock.Styled(soft(BlockSoundGroup.WOOL).noCollision(), 0, 0, 0, 16, 1.2, 16, 3));
+        registerExtra(items, "plant_pots", new DecorBlock.Styled(soft(BlockSoundGroup.STONE), 3, 0, 3, 13, 14, 13, 3));
+        registerExtra(items, "sweets_display", new DecorBlock.Styled(soft(BlockSoundGroup.GLASS), 3, 0, 3, 13, 12, 13, 3));
+
         Registry.register(Registries.ITEM_GROUP, new Identifier(MOD_ID, "main"),
                 FabricItemGroup.builder()
                         .icon(() -> new ItemStack(items.get(0)))
@@ -100,6 +120,11 @@ public class KawaiiDecor implements ModInitializer {
                         .build());
 
         LOGGER.info("Kawaii Decor loaded: {} cute items registered", items.size());
+    }
+
+    private static AbstractBlock.Settings soft(BlockSoundGroup sound) {
+        return AbstractBlock.Settings.create().mapColor(MapColor.PINK).strength(0.3f)
+                .sounds(sound).nonOpaque().pistonBehavior(PistonBehavior.DESTROY);
     }
 
     private static void registerExtra(List<Item> items, String name, Block block) {

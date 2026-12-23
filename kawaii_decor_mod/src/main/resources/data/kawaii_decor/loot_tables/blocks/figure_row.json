@@ -684,6 +684,63 @@
           "name": "kawaii_decor:figure_bunny_idol"
         }
       ]
+    },
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "kawaii_decor:figure_row",
+          "properties": {
+            "slot0": "13"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kawaii_decor:blank_figure"
+        }
+      ]
+    },
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "kawaii_decor:figure_row",
+          "properties": {
+            "slot1": "13"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kawaii_decor:blank_figure"
+        }
+      ]
+    },
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "kawaii_decor:figure_row",
+          "properties": {
+            "slot2": "13"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kawaii_decor:blank_figure"
+        }
+      ]
     }
   ]
 }

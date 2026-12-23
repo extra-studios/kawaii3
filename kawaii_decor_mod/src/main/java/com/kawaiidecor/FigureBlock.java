@@ -35,7 +35,7 @@ import java.util.Map;
  * Each slot stores a figure number (0 = empty, 1..12 = which figure).
  */
 public class FigureBlock extends Block {
-    public static final int FIGURES = 12;
+    public static final int FIGURES = 13;   // 13 = blank spacer
     public static final DirectionProperty FACING = Properties.HORIZONTAL_FACING;
     public static final IntProperty[] SLOTS = {
             IntProperty.of("slot0", 0, FIGURES),
@@ -43,7 +43,7 @@ public class FigureBlock extends Block {
             IntProperty.of("slot2", 0, FIGURES)};
     public static final MapCodec<FigureBlock> CODEC = createCodec(FigureBlock::new);
 
-    /** Filled in by KawaiiDecor when everything is registered. Index 1..12 = figure items. */
+    /** Filled in by KawaiiDecor when everything is registered. Index 1..12 = figures, 13 = blank spacer. */
     public static Block FIGURE_BLOCK;
     public static final Item[] ITEMS = new Item[FIGURES + 1];
 

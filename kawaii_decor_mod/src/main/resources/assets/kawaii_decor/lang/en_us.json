@@ -25,5 +25,18 @@
   "item.kawaii_decor.figure_kitsune": "Kitsune Girl Figure",
   "item.kawaii_decor.figure_plugsuit_pilot": "Plugsuit Pilot Girl Figure",
   "item.kawaii_decor.figure_cat_mascot": "Round Cat Mascot Figure",
-  "item.kawaii_decor.figure_bunny_idol": "Sleepy Bunny Idol Figure"
+  "item.kawaii_decor.figure_bunny_idol": "Sleepy Bunny Idol Figure",
+  "block.kawaii_decor.fairy_lights": "Fairy Light Strand",
+  "block.kawaii_decor.heart_mirror": "Kawaii Wall Mirror",
+  "block.kawaii_decor.wall_hanging": "Dreamy Wall Hanging",
+  "block.kawaii_decor.neon_sign": "Neon Sign",
+  "block.kawaii_decor.plush_pile": "Plushie Pile",
+  "block.kawaii_decor.cloud_pouf": "Cloud Pouf",
+  "block.kawaii_decor.bedside_table": "Cutecore Bedside Table",
+  "block.kawaii_decor.vanity_table": "Kawaii Vanity Table",
+  "block.kawaii_decor.pillow_pile": "Pillow Pile",
+  "block.kawaii_decor.cute_rug": "Cutecore Rug",
+  "block.kawaii_decor.plant_pots": "Pastel Plant Pot",
+  "block.kawaii_decor.sweets_display": "Sweets Display",
+  "item.kawaii_decor.blank_figure": "Blank Figure (Spacer)"
 }
