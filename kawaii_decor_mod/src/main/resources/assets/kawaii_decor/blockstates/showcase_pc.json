@@ -1,64 +1,20 @@
 {
-  "variants": {
-    "facing=north,style=0": {
-      "model": "kawaii_decor:block/showcase_pc_0"
-    },
-    "facing=north,style=1": {
-      "model": "kawaii_decor:block/showcase_pc_1"
-    },
-    "facing=north,style=2": {
-      "model": "kawaii_decor:block/showcase_pc_2"
-    },
-    "facing=north,style=3": {
-      "model": "kawaii_decor:block/showcase_pc_0"
-    },
-    "facing=east,style=0": {
-      "model": "kawaii_decor:block/showcase_pc_0",
-      "y": 90
-    },
-    "facing=east,style=1": {
-      "model": "kawaii_decor:block/showcase_pc_1",
-      "y": 90
-    },
-    "facing=east,style=2": {
-      "model": "kawaii_decor:block/showcase_pc_2",
-      "y": 90
-    },
-    "facing=east,style=3": {
-      "model": "kawaii_decor:block/showcase_pc_0",
-      "y": 90
-    },
-    "facing=south,style=0": {
-      "model": "kawaii_decor:block/showcase_pc_0",
-      "y": 180
-    },
-    "facing=south,style=1": {
-      "model": "kawaii_decor:block/showcase_pc_1",
-      "y": 180
-    },
-    "facing=south,style=2": {
-      "model": "kawaii_decor:block/showcase_pc_2",
-      "y": 180
-    },
-    "facing=south,style=3": {
-      "model": "kawaii_decor:block/showcase_pc_0",
-      "y": 180
-    },
-    "facing=west,style=0": {
-      "model": "kawaii_decor:block/showcase_pc_0",
-      "y": 270
-    },
-    "facing=west,style=1": {
-      "model": "kawaii_decor:block/showcase_pc_1",
-      "y": 270
-    },
-    "facing=west,style=2": {
-      "model": "kawaii_decor:block/showcase_pc_2",
-      "y": 270
-    },
-    "facing=west,style=3": {
-      "model": "kawaii_decor:block/showcase_pc_0",
-      "y": 270
-    }
+ "variants": {
+  "facing=north": {
+   "model": "kawaii_decor:block/showcase_pc",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "kawaii_decor:block/showcase_pc",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kawaii_decor:block/showcase_pc",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kawaii_decor:block/showcase_pc",
+   "y": 270
   }
+ }
 }

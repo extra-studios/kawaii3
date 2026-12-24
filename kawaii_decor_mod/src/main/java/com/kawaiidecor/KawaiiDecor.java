@@ -112,24 +112,12 @@ public class KawaiiDecor implements ModInitializer {
         registerExtra(items, "plant_pots", new DecorBlock.Styled(soft(BlockSoundGroup.STONE), 3, 0, 3, 13, 14, 13, 3));
         registerExtra(items, "sweets_display", new DecorBlock.Styled(soft(BlockSoundGroup.GLASS), 3, 0, 3, 13, 12, 13, 3));
 
-        // ---- v1.4: showcase PC + desk tech ----
-        registerExtra(items, "showcase_pc", new DecorBlock.Styled(
-                AbstractBlock.Settings.create().mapColor(MapColor.WHITE).strength(1.0f)
-                        .sounds(BlockSoundGroup.GLASS).nonOpaque()
-                        .pistonBehavior(PistonBehavior.DESTROY).luminance(state -> 8),
-                0.5, 0, 1, 15.5, 14.5, 15, 3));
-        DeskBlock.DESK_BLOCK = Registry.register(Registries.BLOCK, new Identifier(MOD_ID, "desk_tech"),
-                new DeskBlock(soft(BlockSoundGroup.METAL).strength(0.5f)
-                        .luminance(state -> state.get(DeskBlock.MONITOR) != 0 ? 7 : 0)));
-        DeskBlock.MONITOR_ITEM = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "white_monitor"),
-                new DeskBlock.DeskItem(new Item.Settings(), 1));
-        DeskBlock.ANGLED_ITEM = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "angled_monitor"),
-                new DeskBlock.DeskItem(new Item.Settings(), 2));
-        DeskBlock.KEYBOARD_ITEM = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "white_keyboard"),
-                new DeskBlock.DeskItem(new Item.Settings(), 0));
-        items.add(DeskBlock.MONITOR_ITEM);
-        items.add(DeskBlock.ANGLED_ITEM);
-        items.add(DeskBlock.KEYBOARD_ITEM);
+        // ---- v1.4: white setup ----
+        registerExtra(items, "lace_pc", new DecorBlock(soft(BlockSoundGroup.GLASS).luminance(state -> 9), 1, 0, 4, 15, 14, 12));
+        registerExtra(items, "showcase_pc", new DecorBlock(soft(BlockSoundGroup.GLASS).luminance(state -> 9), 1, 0, 4, 15, 14, 12));
+        registerExtra(items, "white_monitor", new MonitorBlock(soft(BlockSoundGroup.METAL).luminance(state -> state.get(MonitorBlock.ON) ? 7 : 0)));
+        registerExtra(items, "angled_monitor", new MonitorBlock.Angled(soft(BlockSoundGroup.METAL).luminance(state -> state.get(MonitorBlock.ON) ? 7 : 0)));
+        registerExtra(items, "white_keyboard", new DecorBlock(soft(BlockSoundGroup.STONE), 1, 0, 2, 15, 1.5, 7));
 
         Registry.register(Registries.ITEM_GROUP, new Identifier(MOD_ID, "main"),
                 FabricItemGroup.builder()

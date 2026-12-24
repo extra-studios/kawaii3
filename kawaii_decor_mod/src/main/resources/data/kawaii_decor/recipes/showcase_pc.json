@@ -1,31 +1,16 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    {
-      "item": "minecraft:glass_pane"
-    },
-    {
-      "item": "minecraft:glass_pane"
-    },
-    {
-      "item": "minecraft:iron_ingot"
-    },
-    {
-      "item": "minecraft:redstone"
-    },
-    {
-      "item": "minecraft:white_dye"
-    },
-    {
-      "item": "minecraft:pink_dye"
-    },
-    {
-      "item": "minecraft:string"
-    }
-  ],
-  "result": {
-    "item": "kawaii_decor:showcase_pc",
-    "count": 1
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "kawaii_decor:lace_pc"
+  },
+  {
+   "item": "minecraft:pink_dye"
   }
+ ],
+ "result": {
+  "item": "kawaii_decor:showcase_pc",
+  "count": 1
+ }
 }
