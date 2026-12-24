@@ -38,5 +38,10 @@
   "block.kawaii_decor.cute_rug": "Cutecore Rug",
   "block.kawaii_decor.plant_pots": "Pastel Plant Pot",
   "block.kawaii_decor.sweets_display": "Sweets Display",
-  "item.kawaii_decor.blank_figure": "Blank Figure (Spacer)"
+  "item.kawaii_decor.blank_figure": "Blank Figure (Spacer)",
+  "block.kawaii_decor.showcase_pc": "Kawaii Showcase PC",
+  "block.kawaii_decor.desk_tech": "Desk Setup",
+  "item.kawaii_decor.white_monitor": "White Monitor",
+  "item.kawaii_decor.angled_monitor": "Angled White Monitor",
+  "item.kawaii_decor.white_keyboard": "White Keyboard"
 }

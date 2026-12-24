@@ -112,6 +112,25 @@ public class KawaiiDecor implements ModInitializer {
         registerExtra(items, "plant_pots", new DecorBlock.Styled(soft(BlockSoundGroup.STONE), 3, 0, 3, 13, 14, 13, 3));
         registerExtra(items, "sweets_display", new DecorBlock.Styled(soft(BlockSoundGroup.GLASS), 3, 0, 3, 13, 12, 13, 3));
 
+        // ---- v1.4: showcase PC + desk tech ----
+        registerExtra(items, "showcase_pc", new DecorBlock.Styled(
+                AbstractBlock.Settings.create().mapColor(MapColor.WHITE).strength(1.0f)
+                        .sounds(BlockSoundGroup.GLASS).nonOpaque()
+                        .pistonBehavior(PistonBehavior.DESTROY).luminance(state -> 8),
+                0.5, 0, 1, 15.5, 14.5, 15, 3));
+        DeskBlock.DESK_BLOCK = Registry.register(Registries.BLOCK, new Identifier(MOD_ID, "desk_tech"),
+                new DeskBlock(soft(BlockSoundGroup.METAL).strength(0.5f)
+                        .luminance(state -> state.get(DeskBlock.MONITOR) != 0 ? 7 : 0)));
+        DeskBlock.MONITOR_ITEM = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "white_monitor"),
+                new DeskBlock.DeskItem(new Item.Settings(), 1));
+        DeskBlock.ANGLED_ITEM = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "angled_monitor"),
+                new DeskBlock.DeskItem(new Item.Settings(), 2));
+        DeskBlock.KEYBOARD_ITEM = Registry.register(Registries.ITEM, new Identifier(MOD_ID, "white_keyboard"),
+                new DeskBlock.DeskItem(new Item.Settings(), 0));
+        items.add(DeskBlock.MONITOR_ITEM);
+        items.add(DeskBlock.ANGLED_ITEM);
+        items.add(DeskBlock.KEYBOARD_ITEM);
+
         Registry.register(Registries.ITEM_GROUP, new Identifier(MOD_ID, "main"),
                 FabricItemGroup.builder()
                         .icon(() -> new ItemStack(items.get(0)))

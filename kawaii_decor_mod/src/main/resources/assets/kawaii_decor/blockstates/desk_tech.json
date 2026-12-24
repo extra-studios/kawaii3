@@ -1,0 +1,160 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "monitor": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_straight"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "monitor": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_a"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "monitor": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_b"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "keyboard": "true"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/keyboard"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "monitor": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_straight",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "monitor": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_a",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "monitor": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_b",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "keyboard": "true"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/keyboard",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "monitor": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_straight",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "monitor": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_a",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "monitor": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_b",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "keyboard": "true"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/keyboard",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "monitor": "1"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_straight",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "monitor": "2"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_a",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "monitor": "3"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/monitor_angled_b",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "keyboard": "true"
+      },
+      "apply": {
+        "model": "kawaii_decor:block/keyboard",
+        "y": 270
+      }
+    }
+  ]
+}

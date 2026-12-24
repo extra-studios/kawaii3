@@ -1,23 +1,25 @@
 {
- "type": "minecraft:crafting_shaped",
- "category": "misc",
- "pattern": [
-  "AAA",
-  "BCB"
- ],
- "key": {
-  "A": {
-   "item": "minecraft:glass_pane"
-  },
-  "B": {
-   "item": "minecraft:white_dye"
-  },
-  "C": {
-   "item": "minecraft:iron_ingot"
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_pane"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:white_dye"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "item": "kawaii_decor:angled_monitor",
+    "count": 1
   }
- },
- "result": {
-  "item": "kawaii_decor:angled_monitor",
-  "count": 1
- }
 }
