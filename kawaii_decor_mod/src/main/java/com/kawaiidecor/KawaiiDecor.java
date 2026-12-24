@@ -112,12 +112,6 @@ public class KawaiiDecor implements ModInitializer {
         registerExtra(items, "plant_pots", new DecorBlock.Styled(soft(BlockSoundGroup.STONE), 3, 0, 3, 13, 14, 13, 3));
         registerExtra(items, "sweets_display", new DecorBlock.Styled(soft(BlockSoundGroup.GLASS), 3, 0, 3, 13, 12, 13, 3));
 
-        // ---- v1.4: white setup ----
-        registerExtra(items, "lace_pc", new DecorBlock(soft(BlockSoundGroup.GLASS).luminance(state -> 9), 0, 0, 1, 16, 16, 15));
-        registerExtra(items, "white_monitor", new MonitorBlock(soft(BlockSoundGroup.METAL).luminance(state -> 7)));
-        registerExtra(items, "angled_monitor", new MonitorBlock.Angled(soft(BlockSoundGroup.METAL).luminance(state -> 7)));
-        registerExtra(items, "white_keyboard", new DecorBlock(soft(BlockSoundGroup.STONE), 1, 0, 2, 15, 1.5, 7));
-
         Registry.register(Registries.ITEM_GROUP, new Identifier(MOD_ID, "main"),
                 FabricItemGroup.builder()
                         .icon(() -> new ItemStack(items.get(0)))
